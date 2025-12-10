@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Units Example</title>
+  <style>
+     body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    h1 {
+      text-align: center;
+    }
+    .px-box {
+      width: 200px;
+      height: 100px;
+      background-color: lightblue;
+      margin-bottom: 15px;
+    }
+    .percent-box {
+      width: 50%;
+      height: 100px;
+      background-color: lightgreen;
+      margin-bottom: 15px;
+    }
+    .em-box {
+      font-size: 16px;
+      width: 20em; /* 20 × 16px = 320px */
+      height: 5em;  /* 5 × 16px = 80px */
+      background-color: lightcoral;
+      margin-bottom: 15px;
+    }
+    .rem-box {
+      width: 20rem; /* 20 × root font size (usually 16px) */
+      height: 5rem;  /* 5 × root font size (usually 16px) */
+      background-color: khaki;
+    }
+  </style>
+</head>
+<body>
+  <h1>Implementation of CSS Units</h1>
+  <p>This example shows how different CSS units like px, %, em, and rem affect the design of a webpage.</p>
+
+  <h2>1. Pixels (px)</h2>
+  <div class="px-box">Width = 200px</div>
+
+  <h2>2. Percentage (%)</h2>
+  <div class="percent-box">Width = 50% of page width</div>
+
+  <h2>3. em</h2>
+  <div class="em-box">Width = 20em</div>
+
+  <h2>4. rem</h2>
+  <div class="rem-box">Width = 20rem</div> 
+
+  <p><b>Observation:</b> Resize the browser window to see how % and rem units behave differently from px.</p>
+</body>
+</html>

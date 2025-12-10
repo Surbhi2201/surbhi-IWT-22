@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion & Outfit Inspiration</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #fff7fb;
+        }
+        /* HEADER */
+        header {
+            background: linear-gradient(45deg, #ff4f81, #ff8fcf, #ffdaff);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            font-size: 22px;
+            animation: fadeIn 2s;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        nav {
+            background: #ffdbec;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            margin: 0 18px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #c90052;
+            font-size: 18px;
+        }
+
+        /* BANNER */
+        .banner {
+            width: 100%;
+            height: 350px;
+            background: url("https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e") center/cover;
+            border-bottom: 8px solid #ff5fa2;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+            color: #c90052;
+            font-size: 32px;
+        }
+
+        /* CARD CONTAINER */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 270px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px #ffc1e3;
+            overflow: hidden;
+            transition: 0.4s;
+            animation: fadeInUp 1.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+            box-shadow: 0px 0px 25px #ff5fa2;
+        }
+
+        @keyframes fadeInUp {
+            from {opacity: 0; transform: translateY(40px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #c90052;
+            margin: 10px 0;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+            color: #444;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #c90052;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fashion & Outfit Inspiration</h1>
+    <p>Colourful | Trendy | Stylish | Modern</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Casual</a>
+    <a href="#">Party</a>
+    <a href="#">Traditional</a>
+    <a href="#">Winter</a>
+</nav>
+
+<div class="banner"></div>
+
+<!-- #### OUTFIT SECTIONS #### -->
+
+<h2>Casual Wear</h2>
+<div class="container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1553547274-4f5a5d99b3c5" />
+        <h3>Casual Look 1</h3>
+        <p>Simple and classy everyday outfit.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515375383441-8a482adfe78f" />
+        <h3>Casual Look 2</h3>
+        <p>Trendy street-style for daily wear.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c" />
+        <h3>Casual Look 3</h3>
+        <p>Light, stylish and comfortable.</p>
+    </div>
+</div>
+
+<h2>Party Wear</h2>
+<div class="container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1578764989398-4c99c2046d38" />
+        <h3>Party Look 1</h3>
+        <p>Shiny, bold and fashionable.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b" />
+        <h3>Party Look 2</h3>
+        <p>Beautiful glamour look for events.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d" />
+        <h3>Party Look 3</h3>
+        <p>Elegant and eye-catching style.</p>
+    </div>
+</div>
+
+<h2>Traditional Wear</h2>
+<div class="container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1594744803329-c51a2e36d34e" />
+        <h3>Ethnic Look 1</h3>
+        <p>Graceful traditional styling.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1631388627838-9fb9a2c22a5b" />
+        <h3>Ethnic Look 2</h3>
+        <p>Elegant saree inspiration.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1618336753974-4e2ee4cf2362" />
+        <h3>Ethnic Look 3</h3>
+        <p>Perfect festive outfit.</p>
+    </div>
+</div>
+
+<h2>Winter Fashion</h2>
+<div class="container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0" />
+        <h3>Winter Look 1</h3>
+        <p>Warm and classy winter vibe.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f" />
+        <h3>Winter Look 2</h3>
+        <p>Chic long-coat style.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b" />
+        <h3>Winter Look 3</h3>
+        <p>Soft and cozy sweater look.</p>
+    </div>
+</div>
+
+<footer>
+    © 2025 Fashion Inspiration | Designed by You ✨
+</footer>
+
+</body>
+</html>

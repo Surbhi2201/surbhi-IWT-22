@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Formatting Example</title>
+<!--Question 1-->
+<style>
+    body{
+        background-color:blue;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    } 
+    h1{
+        color:aqua;
+        text-align: center;
+        text-transform:uppercase;
+    }
+    p{
+        background-color: chartreuse;
+        border:2px solid black;
+        padding:10px;
+        margin:20px;
+    }
+    .highlight{
+        color:palevioletred;
+        font-weight:bold;
+        text-decoration: underline;
+    }
+    .box{
+        background-color:cornflowerblue;
+        border:3px; 
+        padding:20px;
+        margin:20px;
+    }
+</style>
+</head>
+<body>
+<h1>CSS Styling Example</h1>
+<p>This paragraph has a white background, black border, padding, and margin.</p>
+<p class="highlight">This is a highlighted paragraph with red bold underlined text.</p>
+<div class="box">This is a box with dashed border, padding, and margin.</div>
+
+</body>
+</html>

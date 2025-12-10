@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rotating Flower</title>
+  <style>
+    :root{
+      --petal-size: 120px;   
+      --container-size: 240px;
+      --petal-color: #ff69b4; 
+      --center-color: #ffd500; 
+      --spin-duration: 6s;
+    }
+    body{
+      display:flex;
+      height:100vh;
+      margin:0;
+      align-items:center;
+      justify-content:center;
+      background: linear-gradient(180deg,#fff8fb,#ffeef6);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    .flower {
+      width: var(--container-size);
+      height: var(--container-size);
+      position: relative;
+      display: block;
+      transform-origin: 50% 50%;
+      animation: spin var(--spin-duration) linear infinite;
+      filter: drop-shadow(0 6px 12px rgba(0,0,0,0.08));
+    }
+    .petal {
+      width: var(--petal-size);
+      height: var(--petal-size);
+      border-radius: 50%;
+      background: var(--petal-color);
+      position: absolute;
+      box-shadow: 0 6px 10px rgba(0,0,0,0.08);
+      border: 2px solid rgba(255,255,255,0.25);
+    }
+    .petal.top-left    { left: 0;top: 0; }
+    .petal.top-right   { right: 0;top: 0;}
+    .petal.bottom-left { left: 0;bottom: 0;}
+    .petal.bottom-right{ right: 0;bottom: 0;}
+    .center {
+      width: calc(var(--petal-size) * 0.83); 
+      height: calc(var(--petal-size) * 0.83);
+      border-radius: 50%;
+      background: var(--center-color);
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.12), inset 0 -6px 10px rgba(0,0,0,0.06);
+      border: 2px solid rgba(0,0,0,0.06);
+    }
+    .flower:hover { animation-play-state: paused; cursor: pointer; }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @media (max-width:420px){
+      :root{
+        --petal-size: 90px;
+        --container-size: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="flower" title="Rotating flower — hover to pause">
+    <div class="petal top-left"></div>
+    <div class="petal top-right"></div>
+    <div class="petal bottom-left"></div>
+    <div class="petal bottom-right"></div>
+    <div class="center"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ball Animation</title>
+<style>
+  .container {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+  }
+
+  .ball {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-color: skyblue;
+    border-radius: 60%; /* makes it look like a ball */
+    animation: moveBall 5s linear infinite;
+  }
+
+  @keyframes moveBall {
+    0%   { top: 0; left: 0; }
+    25%  { top: 0; left: 400px; }
+    50%  { top: 400px; left: 400px; }
+    75%  { top: 400px; left: 0;} 
+    100% { top: 0; left: 0; }
+    
+ }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="ball"></div>
+  </div>
+</body>
+</html>
+
+<!-- <!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Document</title> 
+</head> 
+<body> 
+<img src="2510991201 (1).jpg" alt="photo" width="250"> 
+<a href="https://www.google.com" target="_blank">Google</a><br> 
+<a href="https://www.linkedin.com">Linkedin</a><br> 
+<a href="C:\html1\style.css" target="_parent">CSS file </a><br> 
+</body> 
+</html>   -->
